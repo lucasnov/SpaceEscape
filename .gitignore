@@ -1,0 +1,80 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Crash / logs
+*.log
+sysinfo.txt
+mono_crash.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio / Rider
+.vs/
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.pidb
+*.booproj
+*.VC.db
+*.VC.opendb
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+*.idea/
+
+# Gradle
+.gradle/
+
+# Build outputs and packages
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+*.zip
+
+# Unity generated meta files (some patterns)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Addressables / Streaming Assets temp
+ServerData/
+Assets/StreamingAssets/aa*
+Assets/AddressableAssetsData/link.xml*
+Assets/Addressables_Temp*
+Assets/AddressableAssetsData/*/*.bin*
+
+# Visual Scripting auto-generated
+Assets/Unity.VisualScripting.Generated/
+
+# Temp build/Unity cache folders
+temp/
+Temp/
+
+# Ignore user-specific settings
+*.prefs
+*.log
+
+# Optional: ignore other editors' folders
+.vscode/
+.idea/
+
+# Keep ProjectSettings, Assets and Packages tracked
+!/[Pp]roject[Ss]ettings/
+!/[Aa]ssets/
+!/[Pp]ackages/
